@@ -1,0 +1,14 @@
+torch
+torchvision
+numpy
+pandas
+matplotlib
+scikit-learn
+tqdm
+scipy
+fastapi
+uvicorn
+pydantic
+neurokit2
+dtaidistance
+requests

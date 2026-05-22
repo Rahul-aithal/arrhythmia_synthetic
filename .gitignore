@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+env/
+.env
+
+# Data files (too large for git)
+data/
+processed/
+*.csv
+*.npy
+*.pt
+*.pth
+*.ckpt
+
+# Outputs
+outputs/
+*.png
+*.pdf
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+*.out
+
+# Model weights (push separately or use Git LFS)
+models/*.pt
+models/*.pth
+models/*.npy
